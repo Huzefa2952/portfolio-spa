@@ -47,7 +47,7 @@ src/
 1. **Clone the repository** (if available on GitHub):
    ```bash
    git clone <repository-url>
-   cd project-final
+   cd portfolio-spa
    ```
 
 2. **Install dependencies**:
@@ -292,5 +292,5 @@ For issues or questions, please check the GitHub issues section or create a new 
 
 ---
 
-**Happy showcasing! 🎨**
+
 
